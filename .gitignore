@@ -1,0 +1,4 @@
+.DS_Store
+urls.txt
+.aws-deploy-state
+*.log
